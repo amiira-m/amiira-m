@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi there, I'm Amira 👋
 
-<!--
-**amiira-m/amiira-m** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science undergraduate student at **Somali International University (SIU)** interested in **Full-Stack Web Development**, **Desktop & Database Applications**, and **Computer Networking**. I enjoy building practical projects, organizing clean code, and continuously improving my technical skills.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Technical Skills
+
+* **Web & Frontend:** HTML5, CSS3, Tailwind CSS, JavaScript, Next.js, PHP
+* **Programming & Databases:** C# (Windows Forms), Python, SQL Server, MySQL
+* **Networking & Systems:** Cisco Packet Tracer, VLANs, VTP, DTP, Inter-VLAN Routing, Static Routing, ACLs, Linux/Terminal basics, Git & GitHub
+* **Design & Media:** Adobe Photoshop, Adobe Illustrator, Adobe Premiere Pro
+
+---
+
+## 🚀 Projects
+
+* **Halane Restaurant Website** — Responsive multi-page website (Home, Menu, About Us, Contact) built with HTML, Tailwind CSS, and JavaScript.
+* **AI Garment Sizing & Fit Concept (E-Commerce Capstone)** — E-commerce capstone concept, visual identity mockups, and landing page built with Next.js.
+* **XYZ Supermarket & College Management Systems (`CMS`)** — Desktop applications built with C# Windows Forms and SQL Server for record management, filtering, and sales workflows.
+* **English–Somali BST Dictionary & Data Structures CLI** — Python command-line data structures suite and Binary Search Tree dictionary.
+* **Full-Stack Weekly Portfolio (`fswd-amira`)** — Weekly coursework repository and terminal command practice log.
+
+---
+
+## 🌱 Currently Learning
+
+* Git & GitHub collaboration workflows (branches, pull requests, and code reviews)
+* Expanding full-stack web development and applied machine learning workflows
+* Strengthening networking and cybersecurity fundamentals
+
+---
+
+## 📫 Connect with Me
+
+* **GitHub:** [https://github.com/amiira-m](https://github.com/amiira-m)

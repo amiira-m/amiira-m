@@ -1,6 +1,6 @@
 # Hi there, I'm Amira 👋
 
-Computer Science undergraduate student at **Somali International University (SIU)** interested in **Full-Stack Web Development**, **Desktop & Database Applications**, and **Computer Networking**. I enjoy building practical projects, organizing clean code, and continuously improving my technical skills.
+Computer Science undergraduate student at interested in **Full-Stack Web Development**, **Desktop & Database Applications**, and **Computer Networking**. I enjoy building practical projects, organizing clean code, and continuously improving my technical skills.
 
 ---
 
